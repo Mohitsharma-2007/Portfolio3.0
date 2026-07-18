@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "title": "Aegis-AI",
+    "subtitle": "AI-Powered Security Shield",
+    "description": "Software-only security layer detecting AI-based attacks, LLM scraping, Solana bots, and automation loops using behavioral fingerprinting and pattern analysis.",
+    "tech": ["Node.js", "Python", "FastAPI", "ML Models", "JavaScript"],
+    "githubUrl": "https://github.com/Mohitsharma-2007/Aegis-AI",
+    "liveUrl": null,
+    "image": "/Aegis.png"
+  },
+  {
+    "id": 2,
+    "title": "AETHER",
+    "subtitle": "Local-First Agentic AI Ecosystem",
+    "description": "Fully local, offline-capable AI agent operating autonomously on personal laptops with full contextual memory, Google Drive integration, and WhatsApp remote control.",
+    "tech": ["Python", "Node.js", "Gemini API", "LangChain", "WhatsApp/Twilio", "FastAPI"],
+    "githubUrl": "https://github.com/Mohitsharma-2007/AETHER",
+    "liveUrl": null,
+    "image": "/AETHER-m.png"
+  },
+  {
+    "id": 3,
+    "title": "TransBook",
+    "subtitle": "AI-Enhanced Invoice Management",
+    "description": "Windows desktop app automating GST-compliant tax invoicing, payment distribution, TDS management, and partner settlements with AI anomaly detection.",
+    "tech": ["Electron.js", "Node.js", "Python", "SQLite", "React", "FastAPI"],
+    "githubUrl": "https://github.com/Mohitsharma-2007/TransBook",
+    "liveUrl": null,
+    "image": "/Transbook-M.png"
+  },
+  {
+    "id": 4,
+    "title": "Clause",
+    "subtitle": "AI Legal Document Intelligence",
+    "description": "Automated legal clause extraction, contract analysis, and compliance review pipeline — turning hours of manual review into seconds with structured AI outputs.",
+    "tech": ["Python", "LangChain", "FastAPI", "React", "Claude API", "PostgreSQL"],
+    "githubUrl": "https://github.com/Mohitsharma-2007/-Clause",
+    "liveUrl": "https://clause.mohitfolio.app/",
+    "image": "/CLAUSE-M.png"
+  },
+  {
+    "id": 5,
+    "title": "Aarambh — GOE",
+    "subtitle": "India's Answer to Palantir + Bloomberg",
+    "description": "Cross-domain Global Ontology Engine with a unified knowledge graph spanning geopolitics, economics, defense, technology, climate, and society.",
+    "tech": ["Python", "LangGraph", "FastAPI", "React", "Graph DBs"],
+    "githubUrl": "https://github.com/Mohitsharma-2007/Aarambh",
+    "liveUrl": "https://aarambh.mohitfolio.app/",
+    "image": "/Aarambh-m.png"
+  },
+  {
+    "id": 6,
+    "title": "WAAIS",
+    "subtitle": "WhatsApp Agentic AI Suite",
+    "description": "Conversational agentic AI platform delivered entirely over WhatsApp — task execution, document handling, scheduling, and automation for non-technical users.",
+    "tech": ["Python", "FastAPI", "LangGraph", "WhatsApp Cloud API", "Gemini API"],
+    "githubUrl": "https://github.com/Mohitsharma-2007/WAAIS",
+    "liveUrl": "https://waais.mohitfolio.app/",
+    "image": "/WAISS.png"
+  },
+  {
+    "id": 7,
+    "title": "OmniIntel",
+    "subtitle": "Real-Time Financial Intelligence",
+    "description": "Multi-agent financial platform ingesting live market data, company filings, regulatory updates, and macroeconomic indicators for institutional-grade decisions.",
+    "tech": ["Python", "FastAPI", "LangGraph", "React", "SQL", "WebSockets"],
+    "githubUrl": "https://github.com/Mohitsharma-2007/OmniIntel",
+    "liveUrl": "https://omniintel.mohitfolio.app/",
+    "image": "/Omniintel-m.png"
+  },
+  {
+    "id": 8,
+    "title": "Manthan",
+    "subtitle": "Agentic Research & Reasoning Engine",
+    "description": "Multi-agent research orchestration system that decomposes complex queries, runs parallel investigations, and synthesises citation-backed reports end-to-end.",
+    "tech": ["Python", "LangGraph", "FastAPI", "Next.js", "Claude API"],
+    "githubUrl": "https://github.com/Mohitsharma-2007/Manthan",
+    "liveUrl": "https://manthan.mohitfolio.app/",
+    "image": "/MANTHAN.png"
+  },
+  {
+    "id": 9,
+    "title": "KickShaven",
+    "subtitle": "Premium Sneaker Commerce Platform",
+    "description": "Full-stack e-commerce experience for sneaker drops with cinematic product storytelling, real-time inventory, and integrated checkout.",
+    "tech": ["Next.js", "React", "Node.js", "Tailwind CSS", "Stripe"],
+    "githubUrl": "https://github.com/Mohitsharma-2007/KICKSHAVEN",
+    "liveUrl": "https://kickshaven.mohitfolio.app/",
+    "image": "/kickshaven.png"
+  }
+]
